@@ -72,7 +72,7 @@
                 </section>
 
                 <section id="stepForm" class="step hidden">
-                    <form id="formulario">
+                    <form id="formulario" enctype="multipart/form-data">
                         <!-- ================= DADOS PESSOAIS ================= -->
 
                         <div class="form-group">
@@ -183,21 +183,6 @@
                         <div class="form-group full">
                             <label>Observações *</label>
                             <textarea name="observacoes" required></textarea>
-                        </div>
-
-                        <div class="form-group">
-                            <label>Frente do Documento *</label>
-                            <input type="file" name="doc_frente" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label>Verso do Documento *</label>
-                            <input type="file" name="doc_verso" required>
-                        </div>
-
-                        <div class="form-group full">
-                            <label>Selfie com Documento *</label>
-                            <input type="file" name="selfie_doc" required>
                         </div>
 
                         <!-- BOTÃO -->

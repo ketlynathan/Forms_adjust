@@ -1,0 +1,9 @@
+{
+    "name": "foms/projeto",
+    "autoload": {
+        "psr-4": {
+            "Src\\": "src/"
+        }
+    },
+    "require": {}
+}
